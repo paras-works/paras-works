@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring Software Developer | Code. Build. Learn.
+Software Developer | Code. Build. Learn.
 
 
 # 💻 Tech Stack:
